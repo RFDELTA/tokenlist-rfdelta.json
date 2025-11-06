@@ -1,0 +1,39 @@
+{
+  "name": "RFDELTA Token List",
+  "logoURI": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAFf0lEQVR4nHWX228VVRTGf2tmzmnpxdIilIu2hVpuDUIwGhDQGGOExERJjLfwwrMG46sPPvgPmPjuJTExUaOY+CAxxoQHgloMSLCIAm1BIFCLAm3PZc7M9mHtPbNnepxkn9l7Zs/6vvWttffaR+iMDABiG5L3BQiE4nvXdwN7GftjXN/eU++ZMfk7+z4qGJcSuAgEbYD9cQYOGPH6DkzyvnvvxgJREdDzWrDgZVJtiKQlUAecAmIgtSTcPCRTK1rqrb0XSHiAgbURCrSsxUqgxk2pOXBfpdR1lERUlN4Db0ciGwu0Ehge0PGV21ANISGXOLWSi9E5qZDpnuaJEOSelcBDgRDbxBuLepyk8PpeeGMfpKk+i6T9/Mx2OXxC0FaBkPyD0HsWClQDWGzA/i2awpJov9ZUEj54ULbnkbGY+SoI/CZF8EJeGLivE17bCe9/r7IeeRp+mlZVIiuxOPldwuWJ519BgVE78ECK3i804dBOuDoLl27B1CxcuQWvbofFps75v3CWc0uyEJQVYGlehDbxxu6HJ0bgo5PQXYXOCnx6Cp4chtEBiK0KYRmMYkLbFhSye8lq8EhUAogTOPwonPgTKk0F6Yzg2h04cREOPwJxC6Jg6Woqxd7dgyXsyvIFqMFaE/ashwe64bPTMNYHB1bCcCds7oOjZ2GoB3YPQT2GMCiFtui5p4C3DP1NKVPCGuiI4NAO+PI0DFWhEUOPwOFB5KVVMBDCF2fg0HaohNaelIBL4SDf1/KrPDkKYL4Jz4/D3QWYmIJ1XXBkDezvgc0h5oVueHMYTkxBow7PbYL5hoYtsyUZqE+kGIIyQ7fjre6FZ8bgkwmoRrCrB4YqMBjBgMC9BmyswouD8PEpOPAQDPbosgx84LLL4oZC2ysQWIzh5R0wMQMXZ2FbL+zohhsxHL8H55vQV9UEfbYf6nfhzF/wyjb9NpSC5AWVl4TAbo+Z97UWjK+B9QMa3xXLdJnFBhoGfpmHd67Cu9dhtgWbOuGtEfhhEtb3w9ZVasOdHcp+SkagdEqwNQNj4ODD8M05aDYgBhYSJAy08Iwtg4UEjt+Ft2fgg5vQH8GdOhz7HQ6O210RD0YKUEUFXBkNRBPv8VGV9vhF6Kjq7OsNzK/zyEAVBjtUdkGlPjoH712DVggnp7RI7RpRW04FYwo+B0tqOAKJge5O2DcKX53Rj2OjbT6Fb+cwkwtQEWRjF+zqhVqq8y7Vc1tfn4M9I9DVoTZ9RwsK+Gc2EViI4amNcOGmtmpFDcTo+8sN+PAGLKaYPxZhSxestnNEoGYgjODCLFyeg70bNCGRkrOmpAACjRasXQ4P9sOxSZW+lUITjWfLsv87hs9vaTKenYeOAJo2QRP0HkXw3QUY6ofB+6CZLCFRIoCC7d4AP07DPzWQQEENevfb+RqcX4SFFG7GWnITcgISwO0anLoKj41Ay8XfeATcsRmgFsOGVbrUfp6GSgT1RD2ru5bAYgL3EmikcLkOM3WYa2ke1BLbbD8KYeKqqjc8oMvSSHZcjzLvEwOVCoyvhd9uaBJ2RsrW1YPI5oA7H2gaa3h6q2o0sSFoWcdSIGjB5E3YuhZm/tU5FjcnECewbrl6P7QCRlfm5z933ou8I5e/xTpJHYGW0VDGqarXMppbxsDqPpi+DUEAxiD0VkxWtVzxcKXUL8vtKpt/+X84UvKTceruaG0wos7ad5FKZM9ssS0eadLmWF4i4LbswibqE/DBTXHskY2yD7CxTile0uYuzuU2KvgA/p+V1HvnPY90a5ScRBZXsQlI/gcjJd+8peS+/7fM39gyYNOGnLHHcp+E2L44g7bvPE/FU4BiGHzgMonyc3tFhcrn3M/O9eTL0Je+oLw/KKtQSsoCUR3/B68gjvM15pjhAAAAAElFTkSuQmCC",
+  "keywords": [
+    "rfdelta",
+    "erc20",
+    "defi"
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "timestamp": "2005-11-03T00:00:00Z",
+  "tokens": [
+    {
+      "chainId": 1,
+      "address": "0x9603661E2262FA80B52f21090961BcB7CE04E3ab",
+      "name": "RFDELTA Token",
+      "symbol": "RFDELTA",
+      "decimals": 18,
+      "logoURI": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAFf0lEQVR4nHWX228VVRTGf2tmzmnpxdIilIu2hVpuDUIwGhDQGGOExERJjLfwwrMG46sPPvgPmPjuJTExUaOY+CAxxoQHgloMSLCIAm1BIFCLAm3PZc7M9mHtPbNnepxkn9l7Zs/6vvWttffaR+iMDABiG5L3BQiE4nvXdwN7GftjXN/eU++ZMfk7+z4qGJcSuAgEbYD9cQYOGPH6DkzyvnvvxgJREdDzWrDgZVJtiKQlUAecAmIgtSTcPCRTK1rqrb0XSHiAgbURCrSsxUqgxk2pOXBfpdR1lERUlN4Db0ciGwu0Ehge0PGV21ANISGXOLWSi9E5qZDpnuaJEOSelcBDgRDbxBuLepyk8PpeeGMfpKk+i6T9/Mx2OXxC0FaBkPyD0HsWClQDWGzA/i2awpJov9ZUEj54ULbnkbGY+SoI/CZF8EJeGLivE17bCe9/r7IeeRp+mlZVIiuxOPldwuWJ519BgVE78ECK3i804dBOuDoLl27B1CxcuQWvbofFps75v3CWc0uyEJQVYGlehDbxxu6HJ0bgo5PQXYXOCnx6Cp4chtEBiK0KYRmMYkLbFhSye8lq8EhUAogTOPwonPgTKk0F6Yzg2h04cREOPwJxC6Jg6Woqxd7dgyXsyvIFqMFaE/ashwe64bPTMNYHB1bCcCds7oOjZ2GoB3YPQT2GMCiFtui5p4C3DP1NKVPCGuiI4NAO+PI0DFWhEUOPwOFB5KVVMBDCF2fg0HaohNaelIBL4SDf1/KrPDkKYL4Jz4/D3QWYmIJ1XXBkDezvgc0h5oVueHMYTkxBow7PbYL5hoYtsyUZqE+kGIIyQ7fjre6FZ8bgkwmoRrCrB4YqMBjBgMC9BmyswouD8PEpOPAQDPbosgx84LLL4oZC2ysQWIzh5R0wMQMXZ2FbL+zohhsxHL8H55vQV9UEfbYf6nfhzF/wyjb9NpSC5AWVl4TAbo+Z97UWjK+B9QMa3xXLdJnFBhoGfpmHd67Cu9dhtgWbOuGtEfhhEtb3w9ZVasOdHcp+SkagdEqwNQNj4ODD8M05aDYgBhYSJAy08Iwtg4UEjt+Ft2fgg5vQH8GdOhz7HQ6O210RD0YKUEUFXBkNRBPv8VGV9vhF6Kjq7OsNzK/zyEAVBjtUdkGlPjoH712DVggnp7RI7RpRW04FYwo+B0tqOAKJge5O2DcKX53Rj2OjbT6Fb+cwkwtQEWRjF+zqhVqq8y7Vc1tfn4M9I9DVoTZ9RwsK+Gc2EViI4amNcOGmtmpFDcTo+8sN+PAGLKaYPxZhSxestnNEoGYgjODCLFyeg70bNCGRkrOmpAACjRasXQ4P9sOxSZW+lUITjWfLsv87hs9vaTKenYeOAJo2QRP0HkXw3QUY6ofB+6CZLCFRIoCC7d4AP07DPzWQQEENevfb+RqcX4SFFG7GWnITcgISwO0anLoKj41Ay8XfeATcsRmgFsOGVbrUfp6GSgT1RD2ru5bAYgL3EmikcLkOM3WYa2ke1BLbbD8KYeKqqjc8oMvSSHZcjzLvEwOVCoyvhd9uaBJ2RsrW1YPI5oA7H2gaa3h6q2o0sSFoWcdSIGjB5E3YuhZm/tU5FjcnECewbrl6P7QCRlfm5z933ou8I5e/xTpJHYGW0VDGqarXMppbxsDqPpi+DUEAxiD0VkxWtVzxcKXUL8vtKpt/+X84UvKTceruaG0wos7ad5FKZM9ssS0eadLmWF4i4LbswibqE/DBTXHskY2yD7CxTile0uYuzuU2KvgA/p+V1HvnPY90a5ScRBZXsQlI/gcjJd+8peS+/7fM39gyYNOGnLHHcp+E2L44g7bvPE/FU4BiGHzgMonyc3tFhcrn3M/O9eTL0Je+oLw/KKtQSsoCUR3/B68gjvM15pjhAAAAAElFTkSuQmCC",
+      "extensions": {
+        "description": "ERC-20 with burn, permit (EIP-2612), pausable transfers, and role-gated mint under a hard cap. Immutable, verified on Ethereum mainnet.",
+        "website": "https://your-website.example",
+        "documentation": "whitepaper.html",
+        "github": "https://github.com/your-org/rfdelta",
+        "twitter": "https://x.com/yourhandle",
+        "telegram": "https://t.me/yourchannel",
+        "discord": "https://discord.gg/yourinvite",
+        "admin": "0x22181EcE77f307d403737dA4f60326E3e2017701",
+        "treasury": "0xc948d3bDb285f27E96E9C337A7C641ad2EED83De",
+        "etherscan": "https://etherscan.io/address/0x9603661E2262FA80B52f21090961BcB7CE04E3ab",
+        "uniswapPosition": "https://app.uniswap.org/positions/v3/ethereum/1121629",
+        "metamask": "https://app.metamask.io/networks/0x1/tokens/0x9603661e2262fa80b52f21090961bcb7ce04e3ab"
+      }
+    }
+  ]
+}
